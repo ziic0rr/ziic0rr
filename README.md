@@ -1,1 +1,3 @@
-13:45 [whitney * sign ata] Bro ts ugly
+![image alt](3bd1551dd93a5b9f219626a4b244399a.jpg) 
+
+making readme soon... maybe try check out on JohnReprieve repository?
